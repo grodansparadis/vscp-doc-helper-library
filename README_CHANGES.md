@@ -1,0 +1,68 @@
+# Changes in vscp-doc-helper-library
+
+Every change that goes into a release is listed here, newest release first.
+Add each change under **Unreleased** when it is made. When a release is
+tagged, rename **Unreleased** to the version and date, and start a new
+**Unreleased** section above it.
+
+## Unreleased
+
+- Added dark theme (c3a76ea)
+- Update copyright (1b2d417)
+- Updated copyright (12aff3b)
+- Changed links to decure ones (eaef771)
+- Added google analytics support (bd47435)
+
+## v13.1.1 - 2019-12-10
+
+- Moved to Docsify (55e19ec)
+- Updated using python to reflect latest change (70bf3ce)
+- Added clearer info to using python (95d195d)
+- Updated copyright (fe6a8e8)
+- Added generation date (d6979d2)
+- Added missing tag (df8c5e9)
+- Added links to other documets (69a17c6)
+- Fixed missing links (1de6bfc)
+- Register handling done (bc67eb0)
+- table class methods  fixed (9328cd9)
+- Fixed missing formatting tag (47deb01)
+- all class variable methods done (ae3f587)
+- General commands fixed (5f70df7)
+- Variables added (88f556e)
+- Tables fixed (bcfd1c9)
+- Fixed missed tag (ae758e1)
+- Fixed missed tag (9d7d61a)
+- Helpers fixed (beea84f)
+- Filter routies addedd (8db8dbd)
+- CANAL methods added (677bd4b)
+- Fixed missed headings (9b5a224)
+- Main methods in place (734e20a)
+- Added receive methods (b8cc2cd)
+- Sendevents added (a20d55b)
+- Added new methods (a16308b)
+- Added vscphlp_doCommand (4633e5d)
+- Added vscphlp_isConnected (6bd196c)
+- Fixed file names (a32da2b)
+- Added vscphlp_setAfterCommandSleep (be90c2f)
+- Added command to left menu (a7c6227)
+- Added vscphlp_setResponseTimeout (0d54b6b)
+- Added newsession (245adaf)
+- Testing long description (d22f4a6)
+- testing samples (31283a5)
+- Testing samples (ce0b242)
+- test format (673cc9f)
+- Adde dlogos and origial files (2317531)
+- Pre init (758ba8f)
+- Updates vscphlp_newsession.md (e1581af)
+- Updates vscphlp_closesession.md (80239a1)
+- Updates README.md (61a1148)
+- Updates SUMMARY.md (2436a5f)
+- Updates SUMMARY.md (b4501fe)
+- Updates SUMMARY.md (527e2ec)
+- Updates vscphlp_closesession.md (aca3805)
+- Updates SUMMARY.md (1a57ce4)
+- Updates vscphlp_newsession.md (54b79a3)
+- Track 1 files into repository. (2bf600a)
+- Updates vscphlp_newsession.md (088f684)
+- Updates vscphlp_newsession.md (42e013d)
+- ...and 10 earlier commits (see `git log`)
