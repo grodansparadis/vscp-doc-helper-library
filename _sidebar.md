@@ -354,8 +354,5 @@
 
 * Other documentation
   * [VSCP documentation portal](https://docs.vscp.org)
-
-
-
-
-
+* [Whole manual (print)](print.md)
+* [Manual as PDF](https://github.com/grodansparadis/vscp-doc-helper-library/releases/download/docs-latest/vscp-doc-helper-library.pdf)

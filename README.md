@@ -19,3 +19,9 @@ Viewable/downloadable documentation is [here](https://docs.vscp.org/#vscphelper)
 
 [filename](./bottom_copyright.md ':include')
 
+## Manual as PDF
+
+The whole manual is available as a PDF:
+[vscp-doc-helper-library.pdf](https://github.com/grodansparadis/vscp-doc-helper-library/releases/download/docs-latest/vscp-doc-helper-library.pdf) (latest, made from the docs on master).
+Every release includes the PDF manual of its own version, made by the
+**PDF manual** workflow; see [tools/README.md](tools/README.md).
